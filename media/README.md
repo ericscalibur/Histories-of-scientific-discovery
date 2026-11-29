@@ -264,3 +264,12 @@ These files sit in this folder but are deliberately **not** used in any lesson:
   `Franck_Hertz_glowing_layers_Kirsch.jpg` (Commons `Franck-Hertz-Versuch durchgeführt an der
   Hebbelschule Kiel.jpg`, by Benno Kirsch, CC0; cropped to the glowing layers and cathode).
   No freely licensed photo of the original 1914 tube was found.
+- **Stern–Gerlach lab (stern_gerlach.html):** four images embedded as data URLs (resized).
+  `Otto_Stern_ETH_c1940.jpg` (Commons `ETH-BIB-Stern, Otto (1888-1969)-Portrait-Portr 03534.tif`,
+  ETH Library, photographer unknown, public domain); `Otto_Stern_cigar_laboratory_AIP.jpg`
+  (Commons `Otto Stern smoking a cigar while in laboratory.jpg`, AIP Emilio Segrè Visual Archives,
+  Segrè Collection, CC BY 4.0; converted to grayscale); `Stern_Gerlach_plaque_Frankfurt_Behnsen.jpg`
+  (Commons `FFM Physikalischer Verein Stern-Gerlach-Tafel.jpg`, by Frank Behnsen, CC BY-SA 3.0),
+  used whole and also cropped to the Gerlach relief, since no freely licensed photograph of
+  Gerlach was found. The 1922 postcard to Bohr is not reproduced; the lab redraws it from the
+  student's own plates.
