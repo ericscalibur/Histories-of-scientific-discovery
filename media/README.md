@@ -273,3 +273,15 @@ These files sit in this folder but are deliberately **not** used in any lesson:
   used whole and also cropped to the Gerlach relief, since no freely licensed photograph of
   Gerlach was found. The 1922 postcard to Bohr is not reproduced; the lab redraws it from the
   student's own plates.
+- **Hubble lab (hubble.html):** seven images embedded as data URLs (resized, grayscale).
+  `Edwin_Hubble_Hagemeyer_1931.jpg` (Commons `Studio portrait photograph of Edwin Powell Hubble.JPG`,
+  Johan Hagemeyer 1931, Huntington Library, public domain); `Hubble_at_100-inch_NOIRLab.jpg`
+  (Commons `Hubble at 100-inch (19950424 cd3 07-CC).jpg`, International Gemini Observatory/NOIRLab/NSF/AURA,
+  CC BY 4.0); `Hubble_VAR_plate_M31_1923_opo1115d.jpg` (Commons `Snapshots of the star that changed the
+  Universe (opo1115d).jpg`, NASA, ESA and the Hubble Heritage Team, CC BY 4.0; cropped to Hubble's
+  plate H335H, credited on the plate to Carnegie Observatories); `Hubble_1929_velocity_distance.png`
+  (Commons `Edwin Hubble velocity-distance relation 1929.png`, PNAS 1929, public domain);
+  `Vesto_Slipher_c1905.jpg` (Commons, AIP, public domain); `Georges_Lemaitre_1933.jpg` (Commons
+  `Lemaitre.jpg`, Caltech 1933, public domain); `Henrietta_Leavitt_c1898.jpg` (Commons
+  `Leavitt aavso.jpg`, unknown photographer about 1898, public domain). No freely licensed photograph of Milton Humason was
+  found, so he appears in text only.
